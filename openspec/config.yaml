@@ -1,0 +1,19 @@
+schema: spec-driven
+context: |
+  Badjavii: portafolio y sitio de documentación estático en GitHub Pages.
+  Idioma de documentación y comentarios: español; identificadores de código: inglés.
+  Propuesta técnica: Astro, TypeScript estricto, Markdown y CSS nativo.
+  HTML semántico, navegación multipágina, responsive, accesibilidad y JS selectivo.
+  Mantener SRP, cohesión, atomicidad útil y Doxygen/JSDoc.
+  No publicar datos privados ni inventar contenido personal.
+  main solo release; develop integración; ramas por cambio con PR.
+  Las propuestas iniciales requieren aprobación de Javier; no ejecutar, commitear ni publicar automáticamente.
+rules:
+  proposal:
+    - Definir propósito, alcance, no objetivos e impacto; identificar capacidades duraderas.
+  specs:
+    - Escribir requisitos observables con SHALL o MUST y escenarios WHEN/THEN; no mezclar diseño técnico.
+  design:
+    - Justificar decisiones y dependencias; explicar módulo, límites, migración y verificación.
+  tasks:
+    - Dividir por entregables pequeños comprobables; tareas en orden y sin marcar hasta verificar.
