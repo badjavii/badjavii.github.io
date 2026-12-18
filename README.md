@@ -1,40 +1,23 @@
-# Badjavii's Personal Web 
+# Badjavii — personal website
 
-This is my personal corner of the web. A modular, dynamic static platform designed to showcase my journey through projects, articles, and blog posts. By leveraging Markdown, I decouple content from structure, ensuring seamless updates without re-writing HTML.
+Portafolio y espacio de ingeniería de software de Javier Otero (badjavii), previsto para [GitHub Pages](https://badjavii.github.io/).
 
-## Features
+## Estado
 
-- **Markdown-Driven Engine**: Content is managed via `.md` files parsed in real-time by [Marked.js](https://marked.js.org/).
-- **Modular Page Architecture**: Specific viewers for Blog, Projects, and Articles, allowing unique layouts and scoped styles for different content types.
-- **Custom UI/UX**: A 100% original interface designed in **Figma**, focusing on a clean, developer-centric aesthetic.
-- **Native Dark Mode**: Built-in theme switching using CSS Variables for an optimized reading experience.
+El sitio original sigue en mantenimiento. Esta rama documenta la propuesta de reconstrucción; **Astro, TypeScript, pruebas y despliegue aún no están implementados**. No cambiar el sitio publicado hasta aprobar el cambio de versión.
 
-## Dynamic Routing & Navigation
+## Documentación
 
-To overcome the limitations of static hosting on GitHub Pages, this project implements a **Custom 404 Redirect System**:
+- [Visión y experiencia](docs/project/product-vision.md)
+- [Arquitectura propuesta](docs/project/architecture.md)
+- [Roadmap](docs/project/roadmap.md)
+- [Workflow Git](docs/development/git-workflow.md)
+- [Convenciones y documentación del código](docs/development/code-conventions.md)
+- [OpenSpec y uso con Antigravity](docs/development/openspec-workflow.md)
+- [Instrucciones para agentes](AGENTS.md)
 
-- **Seamless URLs**: Direct access to content via clean paths (e.g., `/blog/my-post`) managed by a specialized `404.html` router.
-- **SPA Experience**: Using the **Vanilla JS History API**, we manipulate the URL in the browser to maintain a Single Page Application feel while fetching content from `src/assets/docs/`.
-- **Content Viewers**: Dedicated `viewer.html` files act as templates to inject parsed Markdown, ensuring a modular and maintainable codebase.
+La propuesta parte de HTML semántico, generación estática, contenido Markdown validado y TypeScript estricto. La versión publicada debe seguir funcionando sin backend.
 
-## Tech Stack & Tools
+## Licencia
 
-- **Core**: HTML5, CSS3 (Custom Properties), and Vanilla JavaScript.
-- **Parsing**: Marked.js for dynamic MD-to-HTML rendering.
-- **Design**: UI/UX authored in Figma.
-- **Deployment**: Automated via GitHub Pages.
-
-## Workflow
-
-I follow a **Gitflow** inspired branching model to maintain professional standards:
-
-- **Main**: Stable, production-ready code.
-- **Develop**: Active integration branch for upcoming features.
-
-## License
-
-This project is licensed under the **GPL-3.0 License**. See the [LICENSE](LICENSE) file for more details.
-
-## Credits
-
-Proudly designed and developed by **Badjavii**.
+[GPL-3.0](LICENSE). No copiar código, recursos, temas ni diseños de terceros sin verificar sus licencias. No publicar documentación privada ni datos personales no autorizados.
